@@ -1,0 +1,104 @@
+{
+  "levels": {
+    "DEBUG": 674,
+    "INFO": 1337,
+    "WARNING": 372,
+    "ERROR": 58,
+    "CRITICAL": 7
+  },
+  "errors_by_hour_msk": {
+    "00": 2,
+    "01": 0,
+    "02": 2,
+    "03": 4,
+    "04": 27,
+    "05": 3,
+    "06": 2,
+    "07": 1,
+    "08": 0,
+    "09": 3,
+    "10": 3,
+    "11": 0,
+    "12": 2,
+    "13": 2,
+    "14": 1,
+    "15": 0,
+    "16": 0,
+    "17": 0,
+    "18": 2,
+    "19": 1,
+    "20": 1,
+    "21": 0,
+    "22": 2,
+    "23": 0
+  },
+  "top_errors": [
+    [
+      "Платёж <N> отклонён банком",
+      14
+    ],
+    [
+      "Payment <N>-<N> declined",
+      10
+    ],
+    [
+      "Write to disk sda<N> failed",
+      9
+    ],
+    [
+      "Нет связи с базой, попытка <N>",
+      9
+    ],
+    [
+      "Retry <N> of <N> failed | queue=orders",
+      6
+    ]
+  ],
+  "longest_gap": {
+    "start": "2026-10-25T04:16:32+03:00",
+    "end": "2026-10-25T04:46:34+03:00",
+    "seconds": 1802
+  },
+  "bad_lines": [
+    {
+      "file": "gateway.log",
+      "line_no": 43,
+      "reason": "неизвестный уровень 'debug'"
+    },
+    {
+      "file": "gateway.log",
+      "line_no": 102,
+      "reason": "неизвестный уровень 'IN2026-10-24T18:57:09'"
+    },
+    {
+      "file": "gateway.log",
+      "line_no": 336,
+      "reason": "ожидались время, уровень и сообщение через ' | '"
+    },
+    {
+      "file": "gateway.log",
+      "line_no": 338,
+      "reason": "неизвестный уровень 'CRIT'"
+    },
+    {
+      "file": "storage.log",
+      "line_no": 84,
+      "reason": "hour must be in 0..23"
+    },
+    {
+      "file": "storage.log",
+      "line_no": 235,
+      "reason": "неизвестный уровень 'WARN'"
+    },
+    {
+      "file": "storage.log",
+      "line_no": 675,
+      "reason": "minute must be in 0..59"
+    },
+    {
+      "file": "storage.log",
+      "line_no": 824,
+      "reason": "ожидались время, уровень и сообщение через ' | '"
+    }
+  ]
+}
